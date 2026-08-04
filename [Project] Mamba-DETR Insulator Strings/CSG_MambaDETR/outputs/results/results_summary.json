@@ -1,0 +1,33 @@
+{
+  "model": "CSG-MambaDETR",
+  "dataset": "CPLID",
+  "key_results": {
+    "insulator_mAP_0.5": "97.8 ± 0.15",
+    "defect_mAP_0.5": "94.3 ± 0.13",
+    "insulator_mAP_0.5_0.95": "76.4 ± 0.18",
+    "defect_mAP_0.5_0.95": "64.7 ± 0.22",
+    "AP_S": "89.6 ± 0.20",
+    "AP_T": "82.1 ± 0.24",
+    "parameters_M": 29.6,
+    "GFLOPs": 68.8,
+    "FPS_RTX4090": 52.4,
+    "FPS_JetsonOrinNano_FP16": 21.3,
+    "FPS_JetsonOrinNano_INT8": 32.5,
+    "precision_defect": "95.6 ± 0.18",
+    "recall_defect": "94.2 ± 0.22",
+    "f1_defect": "94.9 ± 0.20",
+    "fpr_defect": "0.7 ± 0.08",
+    "fnr_defect": "5.8 ± 0.26"
+  },
+  "improvements_vs_YOLOv8": {
+    "insulator_mAP": "+4.6 pp",
+    "defect_mAP": "+8.2 pp",
+    "AP_S": "+16.1 pp",
+    "AP_T": "+17.3 pp"
+  },
+  "improvements_vs_DINO": {
+    "insulator_mAP": "+1.7 pp",
+    "defect_mAP": "+3.5 pp",
+    "AP_S": "+8.0 pp"
+  }
+}
